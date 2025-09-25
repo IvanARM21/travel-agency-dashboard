@@ -17,6 +17,30 @@ importers:
       '@sentry/react':
         specifier: 10.15.0
         version: 10.15.0(react@19.1.1)
+      '@syncfusion/ej2-base':
+        specifier: 31.1.20
+        version: 31.1.20
+      '@syncfusion/ej2-react-buttons':
+        specifier: 31.1.21
+        version: 31.1.21
+      '@syncfusion/ej2-react-charts':
+        specifier: 31.1.21
+        version: 31.1.21
+      '@syncfusion/ej2-react-dropdowns':
+        specifier: 31.1.20
+        version: 31.1.20
+      '@syncfusion/ej2-react-grids':
+        specifier: 31.1.21
+        version: 31.1.21
+      '@syncfusion/ej2-react-maps':
+        specifier: 31.1.17
+        version: 31.1.17
+      '@syncfusion/ej2-react-navigations':
+        specifier: 31.1.20
+        version: 31.1.20
+      '@syncfusion/ej2-react-splitbuttons':
+        specifier: 31.1.17
+        version: 31.1.17
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -585,6 +609,91 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       react: ^16.14.0 || 17.x || 18.x || 19.x
+
+  '@syncfusion/ej2-base@31.1.20':
+    resolution: {integrity: sha512-sFAvaZSfxQnccxLMUgLX1iEmEjxyykSU7bBO6Z+c89+k38+5fGD4LhhRWgsf2kBU88AqYy95yS8oUAlga2TKFQ==}
+    hasBin: true
+
+  '@syncfusion/ej2-buttons@31.1.21':
+    resolution: {integrity: sha512-NcBMK19Yn7//bwbREsdvqy3v1237AzulrphSmeS9SrKMd7L5H6apeqFe1BAkvAs/K+JPpt6A3Dv6Fhl3SkVcUg==}
+
+  '@syncfusion/ej2-calendars@31.1.21':
+    resolution: {integrity: sha512-UZNF+plh6GnA8K9jG/drj2LI30lVdQmvQVB14G9Chdy4tqRHjcnr6C3VDrIIBjg0QSeBwzCk/BcXhrARxVpRBA==}
+
+  '@syncfusion/ej2-charts@31.1.21':
+    resolution: {integrity: sha512-J4V/v11Ht07s1PAcKJUVXG2+/TK/xLWv4cf+pvG3Q0uf1CX/PfsJpjhlw5ow66x42whYYowkEU7L9z0TRVwZWg==}
+
+  '@syncfusion/ej2-compression@31.1.17':
+    resolution: {integrity: sha512-Gl+IDD9GEiTc/lIsMPNGVNDqQojL7q2qehVuFGjaXxE9xKzOiU805+uuhmbJg3kldHFNsdAMDJeKPy4ubwf8bg==}
+
+  '@syncfusion/ej2-data@31.1.17':
+    resolution: {integrity: sha512-jytTgUnRqGoXfzOcvRJ0p+KAPFOD53He3+y3AX8zrej/oPcMtt5iHNc44AvJ7XhpYUHLVvcSFYTd0395q/VPLA==}
+
+  '@syncfusion/ej2-dropdowns@31.1.20':
+    resolution: {integrity: sha512-YuNrt8sWiTZcm2AWHYS6PK9qzQCcc9AsuVQbtvJBrMEiWYKLAPUJGM3Ig/gIwpAFBAyq6TKC739J9DzhdgW+wg==}
+
+  '@syncfusion/ej2-excel-export@31.1.17':
+    resolution: {integrity: sha512-m6GyoLkp1miq/GDYTr471x2+2ZKHKfGvXRcAK2d9xNOG+kBKFxhbt8AkZxbnhFZXeaAfpKkv5kZ0uCpbsPPwgw==}
+
+  '@syncfusion/ej2-file-utils@31.1.17':
+    resolution: {integrity: sha512-CzCB3KSIKRJo9VG7uP5pqPyH8shR0pBM2UDRP9BH2Gvl8YjLmV6QoPWa5aMCkFX0t0BHn1rlfh9sk+rq6LmD8Q==}
+
+  '@syncfusion/ej2-grids@31.1.21':
+    resolution: {integrity: sha512-gdHGQQCG8wdZ6Nh26d9mRaDX5T37afWoiMvH4AJQ7tyoLI1Ynkc1kT7iv0msYcE+SDbyCXqfRhJAWxdlrBcJTw==}
+
+  '@syncfusion/ej2-icons@31.1.17':
+    resolution: {integrity: sha512-5IkOJyoUL7MoOjRE+hf2jC/dCjS+Q1Z34oz49mSvK1vKc2kcYR5Wa7o49uwjAgmJUSZK8O2cGE0M3HHSBFIKSw==}
+
+  '@syncfusion/ej2-inputs@31.1.21':
+    resolution: {integrity: sha512-kjIGhN6NYAOTOV18niCpx/oijuAlDTszNJQolQQmi+wfeVkkb6YDHSyL0da8zhPbNYs4gITvbMwQlMwPoalKHw==}
+
+  '@syncfusion/ej2-lists@31.1.17':
+    resolution: {integrity: sha512-EyU/yUflRQ2hsGvOiguCdqdAeyUmojwllVgnx89MZyJ4zuCSU+OhbETJZ7BB2+8uhleq1cJ3wTY2PtHpBrPErw==}
+
+  '@syncfusion/ej2-maps@31.1.17':
+    resolution: {integrity: sha512-7SqkzTf/BEjqxotMIxTxBVOFk6BIRf1b48meAJypWR86CCN35zc4yW3vpsnMFvJUrFozDrJi+ROFbh+buJVSaw==}
+
+  '@syncfusion/ej2-navigations@31.1.20':
+    resolution: {integrity: sha512-KzJT4vHbMF9ooq8o41xwYUJX70Dr96mMEaRYJusRv/RJ+1zM/UvHhgX8n15TIFTXexH1y+KwkFvYaGchcokBgA==}
+
+  '@syncfusion/ej2-notifications@31.1.17':
+    resolution: {integrity: sha512-1D3qVwrwXq6Umwz/SRTMqY0eBLvh57uswk+8CYVirPMVef9CK/pC70KOoVFoy3xkBg6iFaxud4bZwVDCCRMHHQ==}
+
+  '@syncfusion/ej2-pdf-export@31.1.17':
+    resolution: {integrity: sha512-GbUMp2e8NpiZ/FwjDhPrUcXwPcXI5N8m2eENnqQYV7WRJCnHjjd9IEVTpZJeGRZNVcMPcauMng0Vxz2La7FBlA==}
+
+  '@syncfusion/ej2-popups@31.1.20':
+    resolution: {integrity: sha512-GRPZWX2ZRNS73GpG8NbhC12eBNNqdMR80nhJrun1ZBVfvPTvd6y5/qvJLWg6/kYN02tM+smgyxfxfwOH4HGi3w==}
+
+  '@syncfusion/ej2-react-base@31.1.17':
+    resolution: {integrity: sha512-PvR2kvfMEjRE2kOcBSboMMEVkLNsDs9VV5tSfXzYR4aQ5gOvbQcVRQljxjj6lTTG7z3P5OAP6HxYJ0BMLe+E4g==}
+
+  '@syncfusion/ej2-react-buttons@31.1.21':
+    resolution: {integrity: sha512-FNzpazdAQFVJzNGiI0bKpLPaqTfvZlOm2YNuXv+ymSzUEliyJzc2cFpzM8nphRBT/4It8G9TZ9CmQXlaOhjPiA==}
+
+  '@syncfusion/ej2-react-charts@31.1.21':
+    resolution: {integrity: sha512-fveCkLXuO79SNsiYiqOjggecOooggt4WbQsYHyX//aQuvXXZlY3SxQk1oEKRWnqwvKYgl5SNKmMGnf7/CL5Bbg==}
+
+  '@syncfusion/ej2-react-dropdowns@31.1.20':
+    resolution: {integrity: sha512-yS1OUiPpIrl56yZxmQi0lsiYe5vbQ0tzLdW6DE02F94qo1A9J9PHt2etHiaupX6KXzYY9TEigQ5Sth3SiBXTBQ==}
+
+  '@syncfusion/ej2-react-grids@31.1.21':
+    resolution: {integrity: sha512-Jah6t1Ht899oPGC8ijSszRNegMVlIuZmNd5vlCjVJdMX7qu9Se/FYl09vU932YkCVbnOEZQBq56+MlAgG/pxdg==}
+
+  '@syncfusion/ej2-react-maps@31.1.17':
+    resolution: {integrity: sha512-dKKVK8VThKzXloSbAoSGm8b7PFIPas4misT0ergZUWloD/bfyYiT0J0wzJL85z/PjrzAZHF6QUX+t8Ni9jhcJQ==}
+
+  '@syncfusion/ej2-react-navigations@31.1.20':
+    resolution: {integrity: sha512-+zcSkQAxPCE2dsQFgLqB/o7q0UIUfR9xGDj8fG/6efWeLfyPIUg0QK71aEfi5eC4NKvXxM+fw8PpykkqBJgAoA==}
+
+  '@syncfusion/ej2-react-splitbuttons@31.1.17':
+    resolution: {integrity: sha512-adEY1M73TROtGLd22q3KNaRHQrr/FJDxwykJRkTMhP8wb8PTN1gB4KE5l9lSJQYzl4PUNVu9vbEB27BT3rLVDw==}
+
+  '@syncfusion/ej2-splitbuttons@31.1.17':
+    resolution: {integrity: sha512-8XA9t2wVtSonGnpblqS3FgEoS8sYy6GOh3p99gDKyPI55UYwUcvuHsBaTA/+w4tGwZ5wiNQMKXWaanHXIGvovw==}
+
+  '@syncfusion/ej2-svg-base@31.1.17':
+    resolution: {integrity: sha512-hIj8/OLbrOdlGINaBcVeJkf7M13/WBOOlej3OcM+E6Paf2/XcwpYh++G+hXr0oXZZNFwBFBIuVD9U4D/o2OMpw==}
 
   '@tailwindcss/node@4.1.13':
     resolution: {integrity: sha512-eq3ouolC1oEFOAvOMOBAmfCIqZBJuvWvvYWh5h5iOYfe1HFC6+GZ6EIL0JdM3/niGRJmnrOc+8gl9/HGUaaptw==}
@@ -2134,6 +2243,180 @@ snapshots:
       '@sentry/core': 10.15.0
       hoist-non-react-statics: 3.3.2
       react: 19.1.1
+
+  '@syncfusion/ej2-base@31.1.20':
+    dependencies:
+      '@syncfusion/ej2-icons': 31.1.17
+
+  '@syncfusion/ej2-buttons@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+
+  '@syncfusion/ej2-calendars@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-inputs': 31.1.21
+      '@syncfusion/ej2-lists': 31.1.17
+      '@syncfusion/ej2-popups': 31.1.20
+
+  '@syncfusion/ej2-charts@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-calendars': 31.1.21
+      '@syncfusion/ej2-data': 31.1.17
+      '@syncfusion/ej2-excel-export': 31.1.17
+      '@syncfusion/ej2-navigations': 31.1.20
+      '@syncfusion/ej2-pdf-export': 31.1.17
+      '@syncfusion/ej2-svg-base': 31.1.17
+
+  '@syncfusion/ej2-compression@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-file-utils': 31.1.17
+
+  '@syncfusion/ej2-data@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+
+  '@syncfusion/ej2-dropdowns@31.1.20':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-data': 31.1.17
+      '@syncfusion/ej2-inputs': 31.1.21
+      '@syncfusion/ej2-lists': 31.1.17
+      '@syncfusion/ej2-navigations': 31.1.20
+      '@syncfusion/ej2-notifications': 31.1.17
+      '@syncfusion/ej2-popups': 31.1.20
+
+  '@syncfusion/ej2-excel-export@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-compression': 31.1.17
+
+  '@syncfusion/ej2-file-utils@31.1.17': {}
+
+  '@syncfusion/ej2-grids@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-calendars': 31.1.21
+      '@syncfusion/ej2-compression': 31.1.17
+      '@syncfusion/ej2-data': 31.1.17
+      '@syncfusion/ej2-dropdowns': 31.1.20
+      '@syncfusion/ej2-excel-export': 31.1.17
+      '@syncfusion/ej2-file-utils': 31.1.17
+      '@syncfusion/ej2-inputs': 31.1.21
+      '@syncfusion/ej2-lists': 31.1.17
+      '@syncfusion/ej2-navigations': 31.1.20
+      '@syncfusion/ej2-notifications': 31.1.17
+      '@syncfusion/ej2-pdf-export': 31.1.17
+      '@syncfusion/ej2-popups': 31.1.20
+      '@syncfusion/ej2-splitbuttons': 31.1.17
+
+  '@syncfusion/ej2-icons@31.1.17': {}
+
+  '@syncfusion/ej2-inputs@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-popups': 31.1.20
+      '@syncfusion/ej2-splitbuttons': 31.1.17
+
+  '@syncfusion/ej2-lists@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-data': 31.1.17
+      '@syncfusion/ej2-popups': 31.1.20
+
+  '@syncfusion/ej2-maps@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-compression': 31.1.17
+      '@syncfusion/ej2-data': 31.1.17
+      '@syncfusion/ej2-file-utils': 31.1.17
+      '@syncfusion/ej2-pdf-export': 31.1.17
+      '@syncfusion/ej2-svg-base': 31.1.17
+
+  '@syncfusion/ej2-navigations@31.1.20':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-data': 31.1.17
+      '@syncfusion/ej2-inputs': 31.1.21
+      '@syncfusion/ej2-lists': 31.1.17
+      '@syncfusion/ej2-popups': 31.1.20
+
+  '@syncfusion/ej2-notifications@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-popups': 31.1.20
+
+  '@syncfusion/ej2-pdf-export@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-compression': 31.1.17
+
+  '@syncfusion/ej2-popups@31.1.20':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+
+  '@syncfusion/ej2-react-base@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+
+  '@syncfusion/ej2-react-buttons@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-buttons': 31.1.21
+      '@syncfusion/ej2-react-base': 31.1.17
+
+  '@syncfusion/ej2-react-charts@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-charts': 31.1.21
+      '@syncfusion/ej2-react-base': 31.1.17
+
+  '@syncfusion/ej2-react-dropdowns@31.1.20':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-dropdowns': 31.1.20
+      '@syncfusion/ej2-react-base': 31.1.17
+
+  '@syncfusion/ej2-react-grids@31.1.21':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-grids': 31.1.21
+      '@syncfusion/ej2-react-base': 31.1.17
+
+  '@syncfusion/ej2-react-maps@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-maps': 31.1.17
+      '@syncfusion/ej2-react-base': 31.1.17
+
+  '@syncfusion/ej2-react-navigations@31.1.20':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-navigations': 31.1.20
+      '@syncfusion/ej2-react-base': 31.1.17
+
+  '@syncfusion/ej2-react-splitbuttons@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-react-base': 31.1.17
+      '@syncfusion/ej2-splitbuttons': 31.1.17
+
+  '@syncfusion/ej2-splitbuttons@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
+      '@syncfusion/ej2-popups': 31.1.20
+
+  '@syncfusion/ej2-svg-base@31.1.17':
+    dependencies:
+      '@syncfusion/ej2-base': 31.1.20
 
   '@tailwindcss/node@4.1.13':
     dependencies:
